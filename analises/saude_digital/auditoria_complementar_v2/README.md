@@ -12,3 +12,29 @@ Insumos da revisão assistida por IA, pendente de validação humana independent
 | Seleção combinada (27 UF) | 4.155 | 241 | 143 | 384 |
 
 Os números são ocorrências de metas nas matrizes selecionadas, não iniciativas únicas nem indicadores de maturidade digital. O complemento narrativo é independente e não deve ser somado sem conciliação de duplicidades. A seleção do Pará é exploratória, pois não foi confirmada a correspondência entre o ato de aprovação e os extratos disponíveis. Os totais das matrizes e as propostas não foram submetidos a revisão humana exaustiva. A coluna `pct_revisao` expressa 100 × relacionadas_revisao/n_metas. O índice artificial do leitor de CSV foi removido; conteúdo e identificadores originais preservados.
+
+## Síntese dos macrotemas e percurso quantitativo
+
+- `tabela_1.csv`: síntese das 27 UF, com as contagens e os destaques documentais apresentados no capítulo.
+- `resumo_macrotemas.csv`: distribuição temática das 384 ocorrências incluídas na Tabela 1. A apuração utiliza `metas_recorte_semantico.csv` da Gold V2: selecionar DIRETA e AFIM na última aprovada declarada das 26 UF, e no extrato recente do PA (225 DIRETA + 106 AFIM); acrescentar as 53 ocorrências da auditoria complementar, sem interseção de `id_meta_matriz`. Contabilizar uma vez cada macrotema por ocorrência, separando os rótulos do campo `macrotemas_propostos` por `|`. Os macrotemas são não exclusivos, de modo que os totais das colunas não devem ser somados para obter o número de metas. O rótulo transversal registra propostas sem domínio específico.
+
+Controles do percurso de constituição do corpus e revisão inicial:
+
+| Unidade de contagem | Número |
+|---|---:|
+| Anexos cadastrados no DigiSUS | 551 |
+| PDFs distintos | 334 |
+| Páginas | 25.870 |
+| Ocorrências de meta e respectivo indicador, antes da deduplicação das matrizes | 20.105 |
+| Documentos contendo matrizes de metas | 140 |
+| Previsões anuais estruturadas | 80.420 |
+| Matrizes distintas por UF | 109 |
+| Ocorrências de meta e indicador nessas matrizes | 15.523 |
+| Páginas com pouco texto extraível | 688 |
+| Pares distintos meta–indicador revisados na classificação inicial | 658 |
+| Pares classificados inicialmente como DIRETA / AFIM / INCERTA / FORA | 314 / 136 / 16 / 192 |
+| Ocorrências inicialmente classificadas como DIRETA em todas as matrizes distintas | 789 |
+| Metas nas matrizes selecionadas para a síntese das 27 UF | 4.155 |
+| Metas incluídas no recorte após auditoria complementar | 384 |
+
+O último total inclui a revisão complementar de 53 ocorrências e não deve ser comparado diretamente ao número de pares distintos ou às ocorrências de todas as versões. A classificação em DIRETA/AFIM não discrimina, por si só, informatização de saúde digital em sentido estrito; essa distinção exigiria critérios adicionais e revisão específica das propostas.
