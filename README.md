@@ -35,3 +35,7 @@ FERRÉ, Felipe; MANSANO, Nereu Henrique. Oficina para análise situacional e exp
 ## Uso responsável
 
 Cite a fonte oficial, UF, documento, página, identificador/hash e versão do dataset. O acervo deriva de documentos publicamente acessíveis; a disponibilização de cópias e texto integral requer conferência de dados pessoais, direitos e condições de redistribuição. Não se atribui licença aos documentos de terceiros. A publicação LabX não é uma certificação de aprovação, vigência ou qualidade das metas pelo Ministério da Saúde ou pelos Conselhos de Saúde.
+
+## Revisão documental de 29/11/2026
+
+[Conciliação do recorte de saúde digital](analises/saude_digital/conciliacao_20261129/README.md) e [manifesto de curadoria](corpus/curadoria/20261129/manifesto.json): revisão incremental PE e TO; versões históricas preservadas. Para materializar a seleção derivada, execute `python3 corpus/curadoria/20261129/construir_recorte.py --corpus /caminho/corpus_domi_versionado.zip --out /caminho/revisao_20261129`. O recorte provisório contém 3.654 registros, dos quais 341 temáticos.

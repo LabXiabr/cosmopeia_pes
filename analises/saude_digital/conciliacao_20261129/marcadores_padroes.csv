@@ -1,0 +1,16 @@
+marcador;n_metas;ufs;criterio_regex
+FHIR;0;;\bFHIR\b
+HL7;0;;\bHL\s*7\b
+OMOP;0;;\bOMOP\b
+RNDS;2;PB|TO;\bRNDS\b|rede nacional de dados em sa[uú]de
+REDS_RCDS;6;BA|PB|RJ|SC|TO;\bREDS\b|\bRCDS\b|rede estadual de dados em sa[uú]de|rede catarinense de dados em sa[uú]de
+SNOMED_CT;0;;\bSNOMED(?:[- ]?CT)?\b
+openEHR;0;;\bopen\s*EHR\b
+CID11;0;;\bCID[- ]?11\b|\bICD[- ]?11\b
+OBM;0;;\bOBM\b|ontologia brasileira de medicamentos
+LOINC;0;;\bLOINC\b
+CMD;1;RJ;\bCMD\b|conjunto m[ií]nimo de dados
+semantica;0;;interoperabilidade sem[aâ]ntica|sem[aâ]ntic[ao]s?|ontologi[ao]s?|terminologi[ao]s?
+CBO_CNAE;9;AC|AL|AM|DF|ES|MG|MS|RN|SE;\bCBO\b|\bCNAE\b|classifica[çc][ãa]o brasileira de ocupa[çc][õo]es
+interop;3;BA|PE|SC;\binteroper\w*
+BNAFAR;1;PA;\bBNAFAR\b|base nacional de dados de a[çc][õo]es e servi[çc]os da assist[eê]ncia farmac[eê]utica
